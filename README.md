@@ -174,6 +174,7 @@ Every Leetcode problem I solve
 |  |
 | ------- |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Kranthikum4r/Leet-Dump/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0655-print-binary-tree](https://github.com/Kranthikum4r/Leet-Dump/tree/master/0655-print-binary-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Kranthikum4r/Leet-Dump/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Design
 |  |
@@ -189,6 +190,7 @@ Every Leetcode problem I solve
 |  |
 | ------- |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Kranthikum4r/Leet-Dump/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0655-print-binary-tree](https://github.com/Kranthikum4r/Leet-Dump/tree/master/0655-print-binary-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Kranthikum4r/Leet-Dump/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Data Stream
 |  |
@@ -224,12 +226,14 @@ Every Leetcode problem I solve
 |  |
 | ------- |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Kranthikum4r/Leet-Dump/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0655-print-binary-tree](https://github.com/Kranthikum4r/Leet-Dump/tree/master/0655-print-binary-tree) |
 | [1254-number-of-closed-islands](https://github.com/Kranthikum4r/Leet-Dump/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Kranthikum4r/Leet-Dump/tree/master/1267-count-servers-that-communicate) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Kranthikum4r/Leet-Dump/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0655-print-binary-tree](https://github.com/Kranthikum4r/Leet-Dump/tree/master/0655-print-binary-tree) |
 | [1254-number-of-closed-islands](https://github.com/Kranthikum4r/Leet-Dump/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Kranthikum4r/Leet-Dump/tree/master/1267-count-servers-that-communicate) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Kranthikum4r/Leet-Dump/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
