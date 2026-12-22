@@ -224,6 +224,7 @@ Every Leetcode problem I solve
 ## Bit Manipulation
 |  |
 | ------- |
+| [0201-bitwise-and-of-numbers-range](https://github.com/Kranthikum4r/Leet-Dump/tree/master/0201-bitwise-and-of-numbers-range) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Kranthikum4r/Leet-Dump/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Kranthikum4r/Leet-Dump/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Kranthikum4r/Leet-Dump/tree/master/3882-minimum-xor-path-in-a-grid) |
