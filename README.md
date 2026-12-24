@@ -121,6 +121,7 @@ Every Leetcode problem I solve
 | ------- |
 | [0013-roman-to-integer](https://github.com/Kranthikum4r/Leet-Dump/tree/master/0013-roman-to-integer) |
 | [0172-factorial-trailing-zeroes](https://github.com/Kranthikum4r/Leet-Dump/tree/master/0172-factorial-trailing-zeroes) |
+| [0319-bulb-switcher](https://github.com/Kranthikum4r/Leet-Dump/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Kranthikum4r/Leet-Dump/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Kranthikum4r/Leet-Dump/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Kranthikum4r/Leet-Dump/tree/master/1352-product-of-the-last-k-numbers) |
@@ -296,4 +297,8 @@ Every Leetcode problem I solve
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Kranthikum4r/Leet-Dump/tree/master/3411-maximum-subarray-with-equal-products) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Kranthikum4r/Leet-Dump/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
